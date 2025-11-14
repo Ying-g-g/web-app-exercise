@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths Challenge Mini Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Maths Challenge Mini Game</h1>
+        <p>Test your maths skills within the given time and lives. <br>Good luck!</p>
+    </header>
+    
+
+    <div id="timelives-container">
+        <div id="lives" class="lives">❤️❤️❤️</div>
+        <div id="timer" class="timer">Time: 30</div>
+    </div>
+
+    <div id="quiz-container">
+        <div id="question-container">
+            <p id="question">5+3</p>
+        </div>
+
+        <input type="number" id="answerInput" placeholder="Your answer">
+        <button id="submit-button" onclick="checkAnswer()">Submit Answer</button>
+        <div id="feedback" class="feedback"></div>
+    </div>
+
+    <div id="score-container">
+        <p>Score: <span id="score">0</span></p>
+    </div>
+
+    <button id="restartBtn" onclick="restartGame()" class="hidden">Restart</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
